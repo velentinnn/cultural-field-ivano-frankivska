@@ -1,0 +1,139 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #f1f0eb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+.section {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 40px;
+}
+.box {
+  width: 200px;
+  height: 120px;
+  background-color: #2b1d16;
+  color: white;
+  font-size: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.box1 {
+  width: 200px;
+  height: 120px;
+  background-color: #2b1d16;
+  color: white;
+  font-size: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.box2 {
+  width: 200px;
+  height: 120px;
+  background-color: #2b1d16;
+  color: white;
+  font-size: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.box3 {
+  width: 200px;
+  height: 120px;
+  background-color: #2b1d16;
+  color: white;
+  font-size: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.box4 {
+  width: 200px;
+  height: 120px;
+  background-color: #2b1d16;
+  color: white;
+  font-size: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.box5 {
+  width: 200px;
+  height: 120px;
+  background-color: #2b1d16;
+  color: white;
+  font-size: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.block {
+  background-color: #dbcfc6;
+  text-align: center;
+  padding: 40px 20px;
+  font-size: 1.4rem;
+  font-weight: 500;
+}
+
+.block2 {
+  font-style: italic;
+}
+
+.title {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  padding: 40px 20px;
+  background-color: #fff;
+}
+
+.title1{
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.block4 {
+  align-self: flex-start;
+  background-color: #6a4a3c;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.block1 {
+  display: flex;
+  gap: 20px;
+}
+
+.box6,.box8 {
+  width: 200px;
+  height: 250px;
+  background-color: #dbcfc6;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  padding-bottom: 20px;
+}
+
+.box7,.box9 {
+  background-color: transparent;
+  border: 1px solid #2b1d16;
+  padding: 10px 20px;
+  font-family: inherit;
+  cursor: pointer;
+}
